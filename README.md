@@ -1,4 +1,3 @@
-```md
 # DEX AMM Project
 
 ## Overview
@@ -188,5 +187,4 @@ This project was built to **learn DeFi fundamentals**, not just write code.
 It demonstrates how real AMM-based exchanges work internally and follows
 best practices used in production protocols.
 
-```
 
